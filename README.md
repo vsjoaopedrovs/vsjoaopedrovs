@@ -10,10 +10,10 @@
 
 <p align="center">
   <a href="https://github.com/ByteVoltaMaze"><img src="https://img.shields.io/badge/ByteVolta-Team%20Captain-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="ByteVolta"/></a>
+  <a href="https://www.linkedin.com/in/vsjoaopedrovs"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.youtube.com/@JoaoPedro-xg5hr"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://www.instagram.com/joaopvs09"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <!-- Adicione aqui quando quiser:
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   -->
 </p>
@@ -23,7 +23,7 @@
 ### 🧭 About me
 
 I'm a high-school student from **Fortaleza, Brazil** (Colégio Farias Brito) who builds autonomous robots end to end — from firmware and sensor fusion to computer vision, simulation and CAD.
-I captain **[ByteVolta](https://github.com/ByteVoltaMaze)**, a RoboCupJunior **Rescue Maze** team that has been competing since 2021 and is now **3× consecutive Latin American champion** and a **top‑6 team at the RoboCup World Championship**.
+I founded and captain **[ByteVolta](https://github.com/ByteVoltaMaze)**, a RoboCupJunior **Rescue Maze** team created in 2024 that is now **3× consecutive Latin American champion** and a **top‑6 team at the RoboCup World Championship**.
 
 - 🤖 Autonomous navigation on microcontrollers: **EKF localization**, **PID wall-following**, **DFS exploration + Dijkstra** path planning on **ESP32-P4 / FreeRTOS**
 - 👁️ Embedded vision: CNN for victim recognition trained by me and deployed on an **OpenMV** camera
